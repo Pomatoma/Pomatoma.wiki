@@ -55,11 +55,8 @@
 
 | 문서 | 설명 |
 |------|------|
-| [프로젝트 기획서](link) | 상세한 기능 명세 및 요구사항 |
-| [개발 가이드](링크) | 개발 환경 설정 및 컨벤션 |
-| [API 문서](링크) | API 명세서 |
-| [회의록](링크) | 주차별 회의 내용 정리 |
-| [트러블슈팅](링크) | 개발 중 발생한 이슈 및 해결책 |
+| [프로젝트 기획서](https://github.com/Pomatoma/Pomatoma/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D) | 상세한 기능 명세 및 요구사항 |
+| [개발 가이드](https://github.com/Pomatoma/Pomatoma/wiki/%F0%9F%9B%A0%EF%B8%8F-%EA%B0%9C%EB%B0%9C-%EA%B0%80%EC%9D%B4%EB%93%9C) | 개발 환경 설정 및 컨벤션 |
 
 <br>
 
